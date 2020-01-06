@@ -1,5 +1,3 @@
-# Read: 01 - SMACSS and Responsive Web Design 
-
 ## How to create a GRID
 
 * CONTEXT  
@@ -103,18 +101,4 @@ $pad: 20px;
     padding-right: $pad;  
   }  
 }  
-
-## Scalable and Modular Architecture for CSS  
-
-SMACSS (pronounced “smacks”) is more style guide than rigid framework.  
-  
-At the very core of SMACSS is categorization.  
- 
-There are five types of categories:  
-* Base  
-* Layout  
-* Module  
-* State  
-* Theme  
-
 
