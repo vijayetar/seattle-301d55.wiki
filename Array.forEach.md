@@ -6,3 +6,7 @@
 * You cannot "break" or "continue" as you can with a for loop
 * By default, forEach does not mutate the array
 * If you mutate it in process, you will have interesting issues
+
+## Reference
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+* [ForEach vs For](https://codeburst.io/javascript-the-difference-between-foreach-and-for-in-992db038e4c2)
