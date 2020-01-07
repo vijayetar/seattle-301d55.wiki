@@ -54,3 +54,32 @@ Base styles include setting heading sizes, default link styles, default font sty
 * Use child or descendant selectors with element selectors if the element selectors will and can be predictable. Using .module span is great if a span will predictably be used and styled the same way every time while within that module.
 
 * Only include a selector that includes semantics. A span or div holds none. A heading has some. A class defined on an element has plenty.
+
+### State
+* A state is something that augments and overrides all other styles. For example, an accordion section may be in a collapsed or expanded state. A message may be in a success or error state.
+
+* States are generally applied to the same element as a layout rule or applied to the same element as a base module class.
+
+* There is plenty of similarity between a sub-module style and a state style. They both modify the existing look of an element. However, they differ in two key ways:
+
+1. State styles can apply to layout and/or module styles; and
+2. State styles indicate a JavaScript dependency.
+
+* In a case where a state rule is made for a specific module, the state class name should include the module name in it. The state rule should also reside with the module rules and not with the rest of the global state rules.
+
+* State rules for modules
+
+.tab {
+    background-color: purple;
+    color: white;
+}
+
+.is-tab-active {
+    background-color: white;
+    color: black;
+}
+* Since the state will likely need to override the style of a more complex rule set, the use of !important is allowed. 
+
+### Theme Rules
+* It is probably self-evident but a theme defines colours and images that give your application or site its look and feel. Separating the theme out into its own set of styles allows for those styles to be easily redefined for alternate themes.
+* Font rules will normally affect base, module and state styles. Font styles won’t normally be specified at the layout level as layouts are intended for positioning and placement, not for stylistic changes like fonts and colours.
