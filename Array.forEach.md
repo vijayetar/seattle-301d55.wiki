@@ -1,5 +1,9 @@
 # ARRAY.FOREACH()
 
+## Video
+
+Watch today's video from the [demo playlist.](https://www.youtube.com/playlist?list=PLVngfM2hsbi-L6G8qlWd8RyRbuTamHt3k){:target="_blank"}
+
 ## Caveats and Notes
 * Applies the callback to each element
 * You cannot "Return" a value
