@@ -22,10 +22,23 @@ So instead of waiting for the results, .then is a promise that will come back to
 * It has several advantages. It allows chaining. But it has pecularities. 
 But you cannot switch resolve, reject. 
 
-let p = new Promise ((resolve,reject) => {
-let sum = 5+7;
-if (sum === 12) { resolve('Success'); } else { reject('Failure'); }
-}) 
-console.log(p);
-p.then((message) => {console.log(`We are in the then, result: ${message}`)})
-p.catch((message) => {console.log(`We are in the catch, result: ${message}`)})
+> let p = new Promise ((resolve,reject) => {
+> let sum = 5+7;
+> if (sum === 12) { resolve('Success'); } else { reject('Failure'); }
+> }) 
+> console.log(p);
+> p.then((message) => {console.log(`We are in the then, result: ${message}`)})
+> p.catch((message) => {console.log(`We are in the catch, result: ${message}`)})
+
+## Promise.all
+
+> const promise1 = Promise.resolve(3);
+> const promise2 = 42;
+> const promise3 = new Promise(function(resolve, reject) {
+>   setTimeout(resolve, 100, 'foo');
+> });
+
+> Promise.all([promise1, promise2, promise3]).then(function(values) {
+>   console.log(values);
+> });
+// expected output: Array [3, 42, "foo"]
