@@ -18,3 +18,27 @@ ALL = *
 * how to filter it  
 **WHERE**  
 
+
+
+***
+**Schema.sql**
+
+DROP TABLE IF EXISTS people;
+CREATE TABLE people {
+id SERIAL PRIMARY KEY,
+first_name VARCHAR(255),
+last_name VARCHAR(255)
+};
+
+INSERT INTO poeple (first_name, last_name) VALUES ('Jin','Kim');
+
+***
+In terminal put - 
+psql
+psql -f schema.sql -d (tablename)
+
+***
+
+
+
+
