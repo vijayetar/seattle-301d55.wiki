@@ -13,4 +13,11 @@ When data is immutable, its state cannot change after it’s created. If you wan
 
 ### Higher-order functions
 When we talk about higher-order functions, we mean a function that either:
-takes one or more functions as arguments, or returns a function as its result  
+takes one or more functions as arguments, or returns a function as its result 
+
+***
+
+send information js = module.exports = Person
+
+***
+const Person = require('...filepath');
