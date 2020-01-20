@@ -1,5 +1,16 @@
+## Use this to send information from the front to the backend and back. Use body-parser to make it secure
+//form action = "/contact" method ="post"  
+//app.use(express.static('./public));  
+//body parser  
+// app.use(express.urlencoded({extended:true}));  
+//app.post('/contact, (request,response) => {  
+//   console.log(request.body);  
+//   response.sendFiel('./thanks.html', {root:'./public'});   
+// })  
+ 
 # For applications that need quick templating, there are many options that we can use. EJS is one of them
 # these are the [docs](https://ejs.co/)
+# this is for [fun](https://evanhahn.github.io/try-EJS/)  
 
 Use [this](https://scotch.io/tutorials/use-ejs-to-template-your-node-application) to get more information on EJS template.
 
