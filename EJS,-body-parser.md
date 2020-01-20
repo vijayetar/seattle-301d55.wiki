@@ -9,7 +9,9 @@ app.use(expressLayouts);
 install Cors, express, body parser, path (joins two paths)
 npm install --S express-ejs-layouts
 
-npm install -S express body-parser cors ejs
+npm install -S express body-parser cors ejs  
+
+> app.use(express.urlencoded({extended:true})); CAN BE USED INSTEAD
 
 
 app.use(bodyParser());
