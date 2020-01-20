@@ -1,4 +1,5 @@
 # For applications that need quick templating, there are many options that we can use. EJS is one of them
+# these are the [docs](https://ejs.co/)
 
 Use [this](https://scotch.io/tutorials/use-ejs-to-template-your-node-application) to get more information on EJS template.
 
