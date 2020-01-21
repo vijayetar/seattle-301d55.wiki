@@ -1,9 +1,29 @@
 ## Use this to send information from the front to the backend and back. Use body-parser to make it secure
-//form action = "/contact" method ="post"  
-//app.use(express.static('./public));  
-//body parser  
+//<form action = "/searches/new" method ="post">  </form>
+app.use(express.static('./public');
+//app.set('view engine', 'ejs');
 // app.use(express.urlencoded({extended:true}));  
-//app.post('/contact, (request,response) => {  
+// routes for home page
+// app.get('/',  getHomePage);
+function getHomePage(request,response){ response.status(200).render('index');
+}
+app.get('/searches/new', displaySearch);
+function displaySearch(request,response) { response.status(200).render('./pages/searches/new.ejs');
+}
+app.post('/searches/new', collectBook);
+function collectBook(request, response) {
+console.log(request.body);
+let searchWord = request.body.search[0];
+let searchType = request.body.search[1];
+let url = '';
+ if (searchType === 'title') { url += `intitle:${searchWord}`} else { url += `inauthor:${searchWord}`}
+superagent.get(url).then(agentResults => { let bookArray = agentResults.body.items; const betterBookArray = bookArray.map(book => new Book(book.volumeInfo); respond.send(200).render)})  
+function Book(obj) { const placeholderImage = 'https://i.imgur.com/J5LVHEL.jpg'; this.title = info.title || 'No title available';}  
+
+}
+}
+
+// app.post('/contact, (request,response) => {  
 //   console.log(request.body);  
 //   response.sendFiel('./thanks.html', {root:'./public'});   
 // })  
@@ -22,7 +42,7 @@ npm install --S express-ejs-layouts
 
 npm install -S express body-parser cors ejs  
 
-> app.use(express.urlencoded({extended:true})); CAN BE USED INSTEAD
+> **app.use(express.urlencoded({extended:true})); CAN BE USED INSTEAD**
 
 
 app.use(bodyParser());
