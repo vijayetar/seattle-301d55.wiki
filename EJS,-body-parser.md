@@ -8,11 +8,11 @@
 //   response.sendFiel('./thanks.html', {root:'./public'});   
 // })  
  
-# For applications that need quick templating, there are many options that we can use. EJS is one of them
-# these are the [docs](https://ejs.co/)
-# this is for [fun](https://evanhahn.github.io/try-EJS/)  
+### For applications that need quick templating, there are many options that we can use. EJS is one of them
+### these are the [docs](https://ejs.co/)
+### this is for [fun](https://evanhahn.github.io/try-EJS/)  
 
-Use [this](https://scotch.io/tutorials/use-ejs-to-template-your-node-application) to get more information on EJS template.
+### Use [this](https://scotch.io/tutorials/use-ejs-to-template-your-node-application) to get more information on EJS template.
 
 var expressLayouts = require('express-ejs-layouts');
 app.use(expressLayouts);
@@ -31,8 +31,19 @@ app.use('cors');
 app.set('views', path.join(_dir_name,'views'));
 app.set('view engine','ejs)
 
+This is the home page:
 app.get('/', function (request,response) {
-response.render('index');});   
+response.status(200).render('index.ejs');});   
+
+This is the list:
+app.get('/list), (request, response) {
+response.status(200).render('list.ejs', {keynameOfArray: globalvariable}); )  
+> You have to use <%=myFavoriteFood%> in the list.ejs file.  
+> Or another way 
+> <% keyNameForArr.forEach((food => {%>   
+> <li><%= food %></li>  
+> <% }) %>
+
 
 > response.render ===> takes in string of the file name, object of the local variables, which could include arrays, and then the call back
 
