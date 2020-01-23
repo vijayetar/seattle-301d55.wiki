@@ -21,3 +21,19 @@ DB normalization helps
 3.   search and sort your data  
 
 There are three common forms of database normalization: 1st, 2nd, and 3rd normal form. They are also abbreviated as 1NF, 2NF, and 3NF respectively. 
+
+### 1st Normal Form   
+
+When the data is in a database table.  The table stores information in rows and columns where one or more columns, called the primary key, uniquely identify each row.
+Each column contains atomic values, and should be not repeating groups of columns.  
+
+### 2nd Normal Form  
+
+The table is in 1st normal form, and
+All the non-key columns are dependent on the table’s primary key.  
+
+### 3rd Normal Form
+A table is in third normal form if:
+
+A table is in 2nd normal form.
+It contains only columns that are non-transitively dependent on the primary key
